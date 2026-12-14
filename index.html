@@ -1,17 +1,335 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-  </head>
-  <body>
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Megújuló energiák – a jövő árama</title>
+  <meta name="description" content="Tudj meg többet a megújuló energiaforrásokról: nap, szél, víz, földhő és biomassza.">
 
 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    
-    <h1>Hello, world!</h1>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-  </body>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-md fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="#top">Megújuló energiák</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#mi-ez">Mi ez?</a></li>
+          <li class="nav-item"><a class="nav-link" href="#forrasok">Energiaforrások</a></li>
+          <li class="nav-item"><a class="nav-link" href="#osszehasonlitas">Összehasonlítás</a></li>
+          <li class="nav-item"><a class="nav-link" href="#magyarorszag">Magyarország</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <header class="hero" id="top">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h1 class="hero-title">Az energia, ami sosem fogy el</h1>
+          <p class="hero-lead">
+            A Nap süt, a szél fúj, a folyók folynak. Ezekből az erőforrásokból
+            áramot és hőt is nyerhetünk, anélkül, hogy a levegőt szennyeznénk.
+            Nézzük meg, hogyan működik!
+          </p>
+          <a href="#forrasok" class="btn btn-sun btn-lg">Ismerd meg az öt forrást</a>
+        </div>
+        <div class="col-lg-5 d-none d-lg-block">
+          <div class="sun" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+
+    <section class="section" id="mi-ez">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-md-6">
+            <h2>Mit jelent az, hogy „megújuló”?</h2>
+            <p>
+              Megújuló energiának nevezzük azokat az energiaforrásokat, amelyek
+              a természetben maguktól pótlódnak, és emberi időskálán nem
+              használhatók el. A Nap például még körülbelül ötmilliárd évig süt.
+            </p>
+            <p>
+              Ezzel szemben a <strong>fosszilis energiahordozók</strong> (kőszén,
+              kőolaj, földgáz) millió évek alatt keletkeztek, és sokkal gyorsabban
+              fogyasztjuk őket, mint ahogy újra képződnének.
+            </p>
+          </div>
+          <div class="col-md-6">
+            <h2>Miért fontos ez?</h2>
+            <p>
+              A fosszilis tüzelőanyagok elégetésekor <strong>szén-dioxid</strong>
+              (CO<sub>2</sub>) kerül a levegőbe. Ez üvegházhatású gáz, vagyis erősíti
+              a globális felmelegedést.
+            </p>
+            <p>
+              A megújuló források működés közben alig vagy egyáltalán nem bocsátanak
+              ki CO<sub>2</sub>-t, ezért kulcsszerepük van az éghajlatvédelemben.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section section-tint" id="forrasok">
+      <div class="container">
+        <h2 class="mb-2">Az öt legfontosabb megújuló forrás</h2>
+        <p class="section-intro">Mindegyik más természeti jelenséget használ fel.</p>
+
+        <div class="row g-4">
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="source-card card-sun">
+              <h3>Napenergia</h3>
+              <p>
+                A <strong>napelem</strong> a fényt közvetlenül árammá alakítja
+                (fotovoltaikus hatás). A <strong>napkollektor</strong> a sugárzás
+                hőjével vizet melegít.
+              </p>
+              <p class="card-note">Hátránya: éjszaka nem termel, borús időben kevesebbet.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="source-card card-wind">
+              <h3>Szélenergia</h3>
+              <p>
+                A fújó szél megforgatja a szélturbina lapátjait. A forgás egy
+                generátort hajt meg, és az áramot termel.
+              </p>
+              <p class="card-note">Hátránya: csak ott éri meg, ahol elég erős és állandó a szél.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="source-card card-water">
+              <h3>Vízenergia</h3>
+              <p>
+                A folyó vizét gáttal felduzzasztják. A lezúduló víz turbinát forgat,
+                a turbina pedig generátort hajt meg.
+              </p>
+              <p class="card-note">Hátránya: a gátak megváltoztatják a folyó élővilágát.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-6">
+            <article class="source-card card-geo">
+              <h3>Geotermikus energia (földhő)</h3>
+              <p>
+                A Föld belseje felé haladva egyre melegebb van. A mélyből feltörő
+                forró vizet fűtésre, fürdőkben pedig gyógyvízként is használják.
+                Nagyobb hőmérsékletnél áramot is lehet vele termelni.
+              </p>
+              <p class="card-note">Hátránya: a mélyfúrás drága.</p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-12 col-lg-6">
+            <article class="source-card card-bio">
+              <h3>Biomassza</h3>
+              <p>
+                Növényi és állati eredetű anyagok: fa, szalma, mezőgazdasági
+                hulladék. Eltüzelve hőt adnak, erjesztve pedig <strong>biogáz</strong>
+                keletkezik belőlük.
+              </p>
+              <p class="card-note">Hátránya: égetéskor szennyező anyagok is a levegőbe kerülhetnek.</p>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section" id="osszehasonlitas">
+      <div class="container">
+        <h2 class="mb-2">Gyors összehasonlítás</h2>
+        <p class="section-intro">Mitől függ, hogy mikor termel az adott forrás?</p>
+
+        <div class="table-responsive">
+          <table class="table compare-table align-middle">
+            <thead>
+              <tr>
+                <th scope="col">Forrás</th>
+                <th scope="col">Mit használ fel?</th>
+                <th scope="col">Mit állít elő?</th>
+                <th scope="col">Mikor termel?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Nap</th>
+                <td>Napsugárzás</td>
+                <td>Áram, hő</td>
+                <td>Nappal, főleg derült időben</td>
+              </tr>
+              <tr>
+                <th scope="row">Szél</th>
+                <td>Mozgó levegő</td>
+                <td>Áram</td>
+                <td>Amikor fúj a szél</td>
+              </tr>
+              <tr>
+                <th scope="row">Víz</th>
+                <td>Folyó víz esése</td>
+                <td>Áram</td>
+                <td>Szinte folyamatosan</td>
+              </tr>
+              <tr>
+                <th scope="row">Földhő</th>
+                <td>A Föld belső hője</td>
+                <td>Hő, áram</td>
+                <td>Éjjel-nappal, egész évben</td>
+              </tr>
+              <tr>
+                <th scope="row">Biomassza</th>
+                <td>Növényi, állati anyagok</td>
+                <td>Hő, áram, biogáz</td>
+                <td>Amikor van üzemanyag</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section section-tint" id="magyarorszag">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <h2>Mi a helyzet Magyarországon?</h2>
+            <p>
+              Hazánk adottságai nem mindenben egyformák. Kattints a témákra, és
+              olvasd el, melyik forrást miért használjuk (vagy miért nem).
+            </p>
+          </div>
+          <div class="col-lg-7">
+            <div class="accordion" id="magyarAccordion">
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                          data-bs-target="#acc1" aria-expanded="true" aria-controls="acc1">
+                    Nap: sok napsütés, sok napelem
+                  </button>
+                </h3>
+                <div id="acc1" class="accordion-collapse collapse show" data-bs-parent="#magyarAccordion">
+                  <div class="accordion-body">
+                    Magyarországon évente nagyjából 2000 napsütéses óra van, ezért a
+                    napelemek nálunk jól működnek. Sok család a háza tetejére is szerel napelemet.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                          data-bs-target="#acc2" aria-expanded="false" aria-controls="acc2">
+                    Földhő: a Kárpát-medence előnye
+                  </button>
+                </h3>
+                <div id="acc2" class="accordion-collapse collapse" data-bs-parent="#magyarAccordion">
+                  <div class="accordion-body">
+                    A Kárpát-medence alatt vékonyabb a földkéreg, ezért a mélyben
+                    könnyebben elérhető a meleg víz. Ezért van hazánkban ennyi
+                    termálfürdő, és sok város távfűtését is földhővel oldják meg.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                          data-bs-target="#acc3" aria-expanded="false" aria-controls="acc3">
+                    Víz és szél: korlátozott lehetőségek
+                  </button>
+                </h3>
+                <div id="acc3" class="accordion-collapse collapse" data-bs-parent="#magyarAccordion">
+                  <div class="accordion-body">
+                    Hazánk többnyire síkság, ezért kevés a nagy eséssel rendelkező folyó,
+                    így vízerőműből keveset termelünk. A szélerőművek száma is kicsi,
+                    mert a szél nálunk általában nem elég erős és egyenletes.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                          data-bs-target="#acc4" aria-expanded="false" aria-controls="acc4">
+                    Biomassza: a mezőgazdaság ereje
+                  </button>
+                </h3>
+                <div id="acc4" class="accordion-collapse collapse" data-bs-parent="#magyarAccordion">
+                  <div class="accordion-body">
+                    Mivel sok a mezőgazdasági terület, rengeteg szalma, faapríték és
+                    egyéb melléktermék keletkezik. Ezekből biomassza-erőművekben
+                    és biogázüzemekben állítanak elő energiát.
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="mit-tehetsz">
+      <div class="container">
+        <h2 class="mb-4">Mit tehetsz te?</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="tip">
+              <h3>Spórolj az árammal</h3>
+              <p>Kapcsold le a lámpát, és ne hagyd készenléti módban a készülékeket.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="tip">
+              <h3>Válassz okosan</h3>
+              <p>Vásárláskor nézd meg az energiacímkét: az A-osztályú gépek kevesebbet fogyasztanak.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="tip">
+              <h3>Beszélj róla</h3>
+              <p>Mesélj a családodnak és a barátaidnak is arról, amit itt olvastál.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="mb-0">Készült iskolai projektként. Az oldal Bootstrap 5 segítségével reszponzív.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
 </html>

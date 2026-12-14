@@ -1,0 +1,223 @@
+
+:root {
+  --teal:   #0f4c5c;   
+  --sun:    #f2b705;   
+  --leaf:   #4f8a3c;  
+  --sky:    #e8f3f6;  
+  --ink:    #14262b;  
+  --water:  #2a7fa8;
+  --earth:  #b5542f;
+  --wind:   #6b8fa0;
+
+  --font-head: "Bitter", Georgia, serif;
+  --font-body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;       
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  line-height: 1.65;
+  color: var(--ink);
+  background-color: #fff;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-head);
+  color: var(--teal);
+  line-height: 1.2;
+}
+
+h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 1rem; }
+h3 { font-size: 1.3rem; }
+
+p { max-width: 65ch; }               
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--sun);
+  outline-offset: 2px;
+}
+
+
+.site-nav {
+  background-color: var(--teal);
+}
+
+.site-nav .navbar-brand {
+  font-family: var(--font-head);
+  font-weight: 800;
+  color: #fff;
+}
+
+.site-nav .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.site-nav .nav-link:hover,
+.site-nav .nav-link:focus {
+  color: var(--sun);
+}
+
+.site-nav .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.5);
+
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,0.9%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+
+.hero {
+  background-color: var(--teal);
+  color: #fff;
+  padding: 8rem 0 5rem;            
+  overflow: hidden;
+}
+
+.hero-title {
+  color: #fff;
+  font-weight: 800;
+  font-size: clamp(2.2rem, 6vw, 3.8rem);
+  margin-bottom: 1.2rem;
+}
+
+.hero-lead {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2rem;
+}
+
+.sun {
+  width: 260px;
+  height: 260px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: var(--sun);
+  box-shadow:
+    0 0 0 24px rgba(242, 183, 5, 0.25),
+    0 0 0 56px rgba(242, 183, 5, 0.12);
+}
+
+
+.btn-sun {
+  background-color: var(--sun);
+  border-color: var(--sun);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.btn-sun:hover,
+.btn-sun:focus {
+  background-color: #ffcb2e;
+  border-color: #ffcb2e;
+  color: var(--ink);
+}
+
+.section {
+  padding: 4.5rem 0;
+}
+
+.section-tint {
+  background-color: var(--sky);
+}
+
+.section-intro {
+  font-size: 1.15rem;
+  margin-bottom: 2.5rem;
+}
+
+.source-card {
+  height: 100%;
+  background: #fff;
+  padding: 1.6rem;
+  border-radius: 0.6rem;
+  border-top: 6px solid var(--teal); 
+  box-shadow: 0 2px 8px rgba(20, 38, 43, 0.12);
+}
+
+.card-sun   { border-top-color: var(--sun); }
+.card-wind  { border-top-color: var(--wind); }
+.card-water { border-top-color: var(--water); }
+.card-geo   { border-top-color: var(--earth); }
+.card-bio   { border-top-color: var(--leaf); }
+
+.card-note {
+  font-size: 0.95rem;
+  color: #46585d;
+  border-top: 1px solid #dde6e9;
+  padding-top: 0.8rem;
+  margin-bottom: 0;
+}
+
+
+.compare-table {
+  background: #fff;
+}
+
+.compare-table thead th {
+  background-color: var(--teal);
+  color: #fff;
+  font-family: var(--font-head);
+  font-weight: 600;
+  border: none;
+}
+
+.compare-table tbody th {
+  color: var(--teal);
+  font-family: var(--font-head);
+}
+
+.compare-table tbody tr:nth-child(even) {
+  background-color: var(--sky);
+}
+
+.accordion {
+  --bs-accordion-active-bg: #fff;
+  --bs-accordion-active-color: var(--teal);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(242, 183, 5, 0.5);
+}
+
+.accordion-button {
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+
+.tip {
+  height: 100%;
+  padding: 1.4rem;
+  border-left: 6px solid var(--leaf);
+  background-color: #f4f8f2;
+}
+
+.tip h3 {
+  margin-bottom: 0.5rem;
+}
+
+.tip p {
+  margin-bottom: 0;
+}
+
+
+.site-footer {
+  background-color: var(--ink);
+  color: rgba(255, 255, 255, 0.8);
+  padding: 1.8rem 0;
+  font-size: 0.95rem;
+}
+
+
+@media (max-width: 767.98px) {
+  body { font-size: 1.05rem; }
+  .hero { padding: 6.5rem 0 3.5rem; }
+  .section { padding: 3rem 0; }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
